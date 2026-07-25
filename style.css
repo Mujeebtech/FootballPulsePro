@@ -182,3 +182,167 @@ news-card{
         font-size: 16px;
     }
 }
+#datetime{
+    margin-top:10px;
+    font-size:18px;
+    color:#ffd700;
+    font-weight:bold;
+}
+/* Football Pulse Pro Upgrade */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+header {
+    background: #0b6623;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+.hero {
+    background: linear-gradient(90deg, #006400, #00a000);
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+    background: white;
+    color: green;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.news-card {
+    background: white;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.news-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+table {
+    width: 95%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: white;
+}
+
+th {
+    background: #0b6623;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+/* Team Search Design */
+
+#team-result {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+#team-result img {
+    width: 100px;
+    margin: 10px;
+}
+
+#team-result h3 {
+    color: green;
+    font-size: 25px;
+}
+/* Professional League Table */
+
+#league-table table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#league-table tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+#league-table td:first-child {
+    font-weight: bold;
+}
+
+#league-table td:nth-child(2) {
+    text-align: left;
+    font-weight: bold;
+}
+/* Live Match Cards */
+
+#live-news .news-card {
+    border-left: 5px solid green;
+}
+
+#live-news h2 {
+    text-align: center;
+    color: green;
+}
+
+#fixtures-list .news-card {
+    border-left: 5px solid orange;
+}
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav a {
+        display: block;
+        margin: 8px;
+    }
+
+    .hero {
+        padding: 30px 10px;
+    }
+
+    .news-card {
+        margin: 10px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    button {
+        width: 100%;
+    }
+}

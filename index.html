@@ -10,6 +10,8 @@
 
 <header>
     <h1>⚽ Football Pulse Pro</h1>
+    <div id="datetime"></div>
+    
     <nav>
         <a href="#">Home</a>
         <a href="#">News</a>
@@ -28,7 +30,20 @@
 </section>
 
 <section class="news">
+    <section id="search-team">
+    <h2>🔍 Search for a Team</h2>
+
+    <input type="text" id="team-name" placeholder="Enter team name">
+
+    <button onclick="searchTeam()">Search</button>
+
+    <div id="team-result"></div>
+</section>
     <h2>Latest News</h2>
+
+    <div id="live-news">
+        <p>Loading live football news...</p>
+    </div>
 
     <div class="news-card">
         <img src="images/football1.jpg" alt="Football News">
@@ -49,8 +64,22 @@
     </div>
 </section>
 
+<section id="standings">
+    <h2>🏆 Premier League Table</h2>
+    <div id="league-table">
+        Loading table...
+    </div>
+</section>
+
+<section id="today-fixtures">
+    <h2>📅 Today's Fixtures</h2>
+    <div id="fixtures-list">
+        Loading today's fixtures...
+    </div>
+</section>
+
 <footer>
-    <p>&copy; 2026 Football Pulse Pro | Created by Mujeeb Ola</p>
+     <p>&copy; 2026 Mujeeb Tech Football News</p>
 </footer>
 
 <script src="script.js"></script>
